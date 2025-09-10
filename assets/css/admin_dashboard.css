@@ -1,0 +1,120 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e9ecef;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+h2 {
+    font-size: 2.2em;
+    color: #343a40;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.6em;
+    color: #495057;
+    margin: 20px 0 10px;
+}
+
+/* Paragraph */
+p {
+    font-size: 1.1em;
+    color: #6c757d;
+}
+
+/* Lists */
+ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+ul li {
+    margin: 15px 0;
+    font-size: 1.2em;
+}
+
+ul li a {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-align: center;
+    width: 100%;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    background-color: #0056b3;
+}
+
+/* Logout Button */
+.logout-button {
+    display: inline-block;
+    background-color: #dc3545;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    h3 {
+        font-size: 1.4em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    ul li a {
+        padding: 10px;
+    }
+}
